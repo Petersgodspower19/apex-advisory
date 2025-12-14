@@ -1,4 +1,6 @@
 
+import Footer from "./_components/Footer";
+import Header from "./_components/Header";
 import "./globals.css";
 
 // const geistSans = Geist({
@@ -20,9 +22,13 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`antialiased`}
+        className={`antialiased flex flex-col`}
       >
-        {children}
+        <Header />
+        <main className="flex-grow">
+          {children}
+        </main>
+        <Footer />
       </body>
     </html>
   );
